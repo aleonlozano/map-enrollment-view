@@ -1,0 +1,1602 @@
+[
+  {
+    "model": "reportes.inscrito",
+    "pk": 1,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-01-01T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 2,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-02-02T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 3,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-03-03T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 4,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-04-04T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 5,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-05-05T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 6,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-06-06T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 7,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-07-07T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 8,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-08-08T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 9,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-09-09T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 10,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-10-10T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 11,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-11-11T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 12,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-12-12T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 13,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-01-13T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 14,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-02-14T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 15,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-03-15T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 16,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-04-16T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 17,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-05-17T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 18,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-06-18T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 19,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-07-19T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 20,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-08-20T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 21,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-09-21T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 22,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-10-22T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 23,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-11-23T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 24,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-12-24T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 25,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-01-25T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 26,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-02-26T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 27,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-03-27T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 28,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-04-28T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 29,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-05-01T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 30,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-06-02T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 31,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-07-03T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 32,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-08-04T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 33,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-09-05T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 34,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-10-06T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 35,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-11-07T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 36,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-12-08T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 37,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-01-09T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 38,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-02-10T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 39,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-03-11T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 40,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-04-12T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 41,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-05-13T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 42,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-06-14T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 43,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-07-15T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 44,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-08-16T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 45,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-09-17T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 46,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-10-18T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 47,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-11-19T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 48,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-12-20T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 49,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-01-21T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 50,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-02-22T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 51,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-03-23T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 52,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-04-24T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 53,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-05-25T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 54,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-06-26T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 55,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-07-27T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 56,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-08-28T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 57,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-09-01T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 58,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-10-02T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 59,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-11-03T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 60,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-12-04T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 61,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-01-05T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 62,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-02-06T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 63,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-03-07T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 64,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-04-08T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 65,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-05-09T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 66,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-06-10T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 67,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-07-11T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 68,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-08-12T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 69,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-09-13T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 70,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-10-14T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 71,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-11-15T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 72,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-12-16T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 73,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-01-17T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 74,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-02-18T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 75,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-03-19T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 76,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-04-20T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 77,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-05-21T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 78,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-06-22T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 79,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-07-23T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 80,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-08-24T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 81,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-09-25T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 82,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-10-26T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 83,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-11-27T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 84,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-12-28T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 85,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-01-01T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 86,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-02-02T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 87,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-03-03T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 88,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-04-04T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 89,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-05-05T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 90,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-06-06T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 91,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-07-07T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 92,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-08-08T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 93,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-09-09T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 94,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-10-10T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 95,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-11-11T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 96,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-12-12T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 97,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-01-13T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 98,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-02-14T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 99,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-03-15T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 100,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-04-16T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 101,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-05-17T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 102,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-06-18T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 103,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-07-19T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 104,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-08-20T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 105,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-09-21T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 106,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-10-22T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 107,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-11-23T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 108,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-12-24T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 109,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-01-25T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 110,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-02-26T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 111,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-03-27T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 112,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-04-28T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 113,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-05-01T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 114,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-06-02T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 115,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-07-03T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 116,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-08-04T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 117,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-09-05T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 118,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-10-06T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 119,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-11-07T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 120,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-12-08T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 121,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-01-09T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 122,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-02-10T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 123,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-03-11T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 124,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-04-12T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 125,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-05-13T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 126,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-06-14T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 127,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-07-15T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 128,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-08-16T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 129,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-09-17T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 130,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-10-18T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 131,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-11-19T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 132,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-12-20T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 133,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-01-21T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 134,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-02-22T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 135,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-03-23T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 136,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-04-24T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 137,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-05-25T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 138,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-06-26T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 139,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-07-27T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 140,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-08-28T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 141,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-09-01T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 142,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-10-02T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 143,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-11-03T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 144,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-12-04T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 145,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-01-05T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 146,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-02-06T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 147,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-03-07T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 148,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-04-08T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 149,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-05-09T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 150,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-06-10T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 151,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-07-11T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 152,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-08-12T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 153,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-09-13T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 154,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-10-14T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 155,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-11-15T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 156,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-12-16T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 157,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-01-17T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 158,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-02-18T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 159,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-03-19T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 160,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-04-20T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 161,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-05-21T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 162,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-06-22T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 163,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-07-23T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 164,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-08-24T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 165,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-09-25T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 166,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-10-26T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 167,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-11-27T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 168,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-12-28T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 169,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-01-01T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 170,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-02-02T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 171,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-03-03T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 172,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-04-04T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 173,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-05-05T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 174,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-06-06T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 175,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-07-07T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 176,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-08-08T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 177,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-09-09T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 178,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-10-10T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 179,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-11-11T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 180,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-12-12T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 181,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-01-13T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 182,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-02-14T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 183,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-03-15T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 184,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-04-16T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 185,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-05-17T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 186,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-06-18T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 187,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-07-19T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 188,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-08-20T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 189,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-09-21T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 190,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-10-22T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 191,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-11-23T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 192,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-12-24T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 193,
+    "fields": {
+      "municipio_codigo": "11001",
+      "creado_en": "2025-01-25T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 194,
+    "fields": {
+      "municipio_codigo": "05001",
+      "creado_en": "2025-02-26T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 195,
+    "fields": {
+      "municipio_codigo": "76001",
+      "creado_en": "2025-03-27T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 196,
+    "fields": {
+      "municipio_codigo": "66001",
+      "creado_en": "2025-04-28T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 197,
+    "fields": {
+      "municipio_codigo": "17001",
+      "creado_en": "2025-05-01T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 198,
+    "fields": {
+      "municipio_codigo": "68001",
+      "creado_en": "2025-06-02T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 199,
+    "fields": {
+      "municipio_codigo": "73001",
+      "creado_en": "2025-07-03T10:00:00"
+    }
+  },
+  {
+    "model": "reportes.inscrito",
+    "pk": 200,
+    "fields": {
+      "municipio_codigo": "54001",
+      "creado_en": "2025-08-04T10:00:00"
+    }
+  }
+]

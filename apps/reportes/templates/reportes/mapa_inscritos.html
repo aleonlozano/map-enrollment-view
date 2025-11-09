@@ -1,0 +1,185 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inscritos por municipio — v9 Django</title>
+  <link href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#f7f9fb; --fg:#101418; --card:#fff; --shadow:0 8px 22px rgba(0,0,0,.08); --border:1px solid rgba(0,0,0,.08); --accent:#2f7d2c;}
+    html,body{height:100%;margin:0;background:var(--bg)}
+    .wrap{display:flex;justify-content:center;align-items:flex-start;padding:18px}
+    .card{width:min(1100px,95vw);aspect-ratio:16/9;background:var(--card);box-shadow:var(--shadow); border-radius:14px;border:var(--border);position:relative;overflow:hidden}
+    #map{position:absolute;inset:0}.leaflet-container{background:transparent}
+    .leaflet-tooltip-pane{z-index:750!important}
+    .ui-stack{position:absolute;top:12px;left:12px;display:flex;flex-direction:column;gap:10px;z-index:900; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+    .legend-card,.search-card{background:#fff;box-shadow:var(--shadow);border-radius:12px;padding:10px 12px; color:var(--fg);user-select:none;border:1px solid rgba(0,0,0,.08)}
+    .legend-title{font-size:13px;font-weight:600;margin:2px 0 6px}
+    .legend-item{display:flex;align-items:center;gap:8px;margin:4px 0;font-size:12px}
+    .chip{width:11px;height:11px;border-radius:50%;border:1px solid rgba(0,0,0,.25)}
+    .search-title{font-size:13px;font-weight:600;margin-bottom:6px}
+    .search-row{display:flex;gap:6px}
+    .search-input{flex:1;padding:8px 10px;font-size:13px;border-radius:10px;border:1px solid rgba(0,0,0,.18);outline:none}
+    .search-btn{padding:8px 10px;font-size:13px;border-radius:10px;border:1px solid rgba(0,0,0,.18);background:#fff;cursor:pointer}
+    .search-btn:hover{border-color:rgba(0,0,0,.3)}
+    .search-hint{margin-top:6px;font-size:11.5px;color:#5b6674}
+    .search-error{color:#a40000}
+    .tt,.hover-card{background:#fff;color:#0c0f12;border:1px solid rgba(0,0,0,.45); font-size:12.5px;box-shadow:0 6px 18px rgba(0,0,0,.22);padding:6px 8px;border-radius:8px}
+    .hover-card{position:absolute;pointer-events:none;z-index:760;display:none}
+    .mun-fill{vector-effect:non-scaling-stroke;transition:fill .16s ease,fill-opacity .16s ease}
+    .mun-border{vector-effect:non-scaling-stroke}
+    .hover-boost{filter:drop-shadow(0 0 2px rgba(0,0,0,.35))}
+    @media (prefers-reduced-motion:reduce){.mun-fill{transition:none!important}}
+    .leaflet-control a.home-btn{background:#fff;border:1px solid rgba(0,0,0,.2); width:26px;height:26px;line-height:26px;text-align:center;font-weight:600;color:#333;text-decoration:none;display:block}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <div id="map"></div>
+    <div class="ui-stack">
+      <div class="legend-card" id="legend"></div>
+      <div class="search-card">
+        <div class="search-title">Buscar municipio</div>
+        <div class="search-row">
+          <input id="municipioInput" class="search-input" type="text" placeholder="Ej: Yopal, Rionegro, Pasto…"/>
+          <button id="buscarBtn" class="search-btn">Buscar</button>
+        </div>
+        <div id="searchHint" class="search-hint">Escribe solo el nombre del municipio.</div>
+      </div>
+    </div>
+    <div class="hover-card" id="hoverCard"></div>
+  </div>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(async function init(){
+  const geoUrl = "{% static 'geodata/colombia_municipios.geojson' %}";
+  const apiUrl = "{% url 'api_inscritos' %}";
+
+  const [gj, dataResp] = await Promise.all([fetch(geoUrl).then(r=>r.json()), fetch(apiUrl).then(r=>r.json())]);
+  const rows = dataResp.rows || [];
+
+  const byCode = new Map(rows.map(r => [String(r.code), Number(r.inscritos)||0]));
+  gj.features.forEach(f => {
+    const p = f.properties || {};
+    const code = String(p.MPIO_CDPMP || p.MPIO_CCDGO || "");
+    p.inscritos = byCode.get(code) || 0;
+  });
+
+  // 1) Tomar todos los valores
+  const values = gj.features.map(f => Number(f.properties.inscritos)||0);
+  const min = Math.min(...values), max = Math.max(...values);
+
+  // 2) Función de cuantiles (ordena y toma percentiles)
+  const Q = (arr,q)=>{const a=arr.slice().sort((x,y)=>x-y);const pos=(a.length-1)*q;
+    const lo=Math.floor(pos), hi=Math.ceil(pos); return a[lo] + (a[hi]-a[lo])*(pos-lo||0);};
+
+  // 3) Cortes (breaks) dinámicos: min, 20%, 40%, 60%, 80%, max
+  const bks = [min,Q(values,.20),Q(values,.40),Q(values,.60),Q(values,.80),max].map(v=>Math.round(v));
+
+  // 4) Paleta y función para asignar color según el rango
+  const colors = ["#eef6ec","#d7edd4","#a9d5a8","#6fba77","#2f7d2c"];
+  const colorFor = v => v<=bks[1]?colors[0]:v<=bks[2]?colors[1]:v<=bks[3]?colors[2]:v<=bks[4]?colors[3]:colors[4];
+
+  const map = L.map('map',{zoomControl:false,attributionControl:false,renderer:L.svg({padding:.5}),
+    scrollWheelZoom:false,doubleClickZoom:false,boxZoom:false,keyboard:false,inertia:false,zoomSnap:.25,zoomDelta:.5});
+  L.control.zoom({position:'bottomright'}).addTo(map);
+
+  map.createPane('fills');    map.getPane('fills').style.zIndex = 400;
+  map.createPane('borders');  map.getPane('borders').style.zIndex = 640;
+  map.createPane('hover');    map.getPane('hover').style.zIndex = 700;
+  map.createPane('selected'); map.getPane('selected').style.zIndex = 705;
+
+  const hoverOutline = L.geoJSON(null,{pane:'hover',interactive:false,className:'mun-border hover-boost',
+    style:{fillOpacity:0,color:'#000',weight:1.6,opacity:.95}}).addTo(map);
+
+  const hoverCard = document.getElementById('hoverCard');
+  const showHover = (html,latlng)=>{hoverCard.innerHTML=html;const pt=map.latLngToContainerPoint(latlng),pad=10;
+    hoverCard.style.left=(pt.x+pad)+'px';hoverCard.style.top=(pt.y+pad)+'px';hoverCard.style.display='block';};
+  const moveHover = latlng=>{const pt=map.latLngToContainerPoint(latlng),pad=10;
+    hoverCard.style.left=(pt.x+pad)+'px';hoverCard.style.top=(pt.y+pad)+'px';};
+  const hideHover = ()=>hoverCard.style.display='none';
+
+  let selectedOutline=null, selectedTooltip=null;
+  const clearSelection=()=>{ if(selectedOutline){map.removeLayer(selectedOutline);selectedOutline=null;}
+    if(selectedTooltip){map.removeLayer(selectedTooltip);selectedTooltip=null;} };
+  const selectFeature=(feature, layer, html)=>{
+    clearSelection();
+    selectedOutline = L.geoJSON(feature,{pane:'selected',interactive:false,style:{fillOpacity:0,color:'#000',weight:2,opacity:1}}).addTo(map);
+    const center = layer.getBounds().getCenter();
+    selectedTooltip = L.tooltip({permanent:true,direction:'center',className:'tt'}).setContent(html).setLatLng(center).addTo(map);
+  };
+
+  const fills = L.geoJSON(gj,{
+    pane:'fills', className:'mun-fill',
+    style:f=>({fillColor:colorFor((f.properties?.inscritos)||0),fillOpacity:.92,weight:0,color:'transparent',opacity:0}),
+    onEachFeature:(f,l)=>{
+      const p=f.properties||{}; const mun=p.MPIO_CNMBR||p.MUNICIPIO||'Municipio'; const dep=p.nombre_departamento||p.DEPARTAMENTO||'Depto';
+      const html = `<b>${mun.toUpperCase()}</b> (${dep})<br>Inscritos: <b>${(p.inscritos||0).toLocaleString('es-CO')}</b>`;
+      l.on('mouseover',e=>{l.setStyle({fillOpacity:1});hoverOutline.clearLayers();hoverOutline.addData(f);showHover(html,e.latlng);});
+      l.on('mousemove',e=>moveHover(e.latlng));
+      l.on('mouseout',()=>{l.setStyle({fillOpacity:.92});hoverOutline.clearLayers();hideHover();});
+      l.on('click',e=>{L.DomEvent.stopPropagation(e);selectFeature(f,l,html);hideHover();});
+    }
+  }).addTo(map);
+
+  L.geoJSON(gj,{pane:'borders',interactive:false,className:'mun-border',
+    style:()=>({fillOpacity:0,color:'#fff',weight:.45,opacity:1})}).addTo(map);
+
+  const initialBounds = fills.getBounds();
+  map.fitBounds(initialBounds,{padding:[18,18]});
+  map.setMaxBounds(initialBounds.pad(0.04));
+  map.options.maxBoundsViscosity = 1.0;
+  const targetZoom = map.getZoom();
+  map.setMinZoom(targetZoom - 0.5);
+  map.setMaxZoom(targetZoom + 4);
+
+  const Home = L.Control.extend({options:{position:'bottomright'}, onAdd:function(){
+    const c=L.DomUtil.create('div','leaflet-bar leaflet-control'); const a=L.DomUtil.create('a','home-btn',c);
+    a.innerHTML='⟲'; a.href='#'; a.title='Restablecer vista';
+    L.DomEvent.on(a,'click',(e)=>{L.DomEvent.stop(e); map.fitBounds(initialBounds,{padding:[18,18]}); hideHover(); clearSelection();});
+    return c; }});
+  map.addControl(new Home());
+  map.on('click',()=>{clearSelection(); hideHover();});
+  map.on('movestart', hideHover);
+
+  const legend = document.getElementById('legend'); const fmt = n => n.toLocaleString('es-CO');
+  legend.innerHTML = [
+    '<div class="legend-title">Inscritos por municipio</div>',
+    `<div class="legend-item"><span class="chip" style="background:${colors[0]}"></span>${fmt(bks[0])} - ${fmt(bks[1])}</div>`,
+    `<div class="legend-item"><span class="chip" style="background:${colors[1]}"></span>${fmt(bks[1]+1)} - ${fmt(bks[2])}</div>`,
+    `<div class="legend-item"><span class="chip" style="background:${colors[2]}"></span>${fmt(bks[2]+1)} - ${fmt(bks[3])}</div>`,
+    `<div class="legend-item"><span class="chip" style="background:${colors[3]}"></span>${fmt(bks[3]+1)} - ${fmt(bks[4])}</div>`,
+    `<div class="legend-item"><span class="chip" style="background:${colors[4]}"></span>${fmt(bks[4]+1)} +</div>`
+  ].join('');
+
+  const index = new Map();
+  const norm = s => (s||"").toString().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-zA-Z0-9\s\-]/g,'').replace(/\s+/g,' ').trim().toUpperCase();
+  fills.eachLayer(l=>{
+    const p=l.feature.properties, mun=p.MPIO_CNMBR||p.MUNICIPIO||"", dep=p.nombre_departamento||p.DEPARTAMENTO||"";
+    const html = `<b>${mun.toUpperCase()}</b> (${dep})<br>Inscritos: <b>${(p.inscritos||0).toLocaleString('es-CO')}</b>`;
+    const entry = {feature:l.feature, layer:l, html};
+    [mun, `${mun} (${dep})`, `${mun} - ${dep}`].forEach(k=>{const kk=norm(k); if(!kk) return; if(!index.has(kk)) index.set(kk, []); index.get(kk).push(entry);});
+  });
+  const $i=document.getElementById('municipioInput'), $b=document.getElementById('buscarBtn'), $hint=document.getElementById('searchHint');
+  const findEntry=q=>{const key=norm(q); if(!key) return null;
+    if(index.has(key)) return index.get(key)[0];
+    for(const [k,arr] of index.entries()){ if(k.startsWith(key)) return arr[0]; }
+    for(const [k,arr] of index.entries()){ if(k.includes(key)) return arr[0]; }
+    return null; };
+  const goSearch=()=>{
+    const e=findEntry($i.value);
+    if(!e){ $hint.textContent='No se encontró el municipio. Intenta "Municipio (Departamento)".'; $hint.classList.add('search-error'); return; }
+    $hint.textContent='Escribe solo el nombre del municipio.'; $hint.classList.remove('search-error');
+    map.fitBounds(e.layer.getBounds(), {padding:[30,30], maxZoom:16});
+    selectFeature(e.feature, e.layer, e.html);
+  };
+  $b.addEventListener('click', goSearch);
+  $i.addEventListener('keydown', ev=>{ if(ev.key==='Enter') goSearch(); });
+})();
+</script>
+</body>
+</html>
